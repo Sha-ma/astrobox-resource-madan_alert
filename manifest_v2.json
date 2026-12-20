@@ -5,7 +5,7 @@
     "name": "环间本地日程-通知模块",
     "description": "环间本地日程 canopus模块 本地提醒专用",
     "preview": [
-      "media/cover-1200x800.png",
+      "media/cover-3x2-stacked.webp",
       "media/screenshot-1-home.png",
       "media/screenshot-2-edit.png",
       "media/screenshot-3-about.png"
@@ -45,6 +45,18 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        },
+        {
+          "type": "resource",
+          "id": "com.madan.schedule"
+        }
+      ]
+    }
   }
 }
