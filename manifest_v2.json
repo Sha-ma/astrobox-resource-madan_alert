@@ -1,0 +1,50 @@
+{
+  "item": {
+    "id": "madan_alert",
+    "restype": "canopus",
+    "name": "环间本地日程-通知模块",
+    "description": "环间本地日程 canopus模块 本地提醒专用",
+    "preview": [
+      "media/cover-1200x800.png",
+      "media/screenshot-1-home.png",
+      "media/screenshot-2-edit.png",
+      "media/screenshot-3-about.png"
+    ],
+    "icon": "media/icon-512.webp",
+    "cover": "media/cover-3x2-stacked.webp",
+    "author": [
+      {
+        "name": "bandbbs_230727",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.4",
+      "file_name": "downloads/madan_alert-1.0.4.canopus",
+      "versionCode": 104,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    },
+    "xmb10p": {
+      "version": "1.0.4",
+      "file_name": "downloads/madan_alert-1.0.4.canopus",
+      "versionCode": 104,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
