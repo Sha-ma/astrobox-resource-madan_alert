@@ -5,13 +5,13 @@
     "name": "环间本地日程-通知模块",
     "description": "环间本地日程 canopus模块 本地提醒专用",
     "preview": [
-      "media/cover-3x2-stacked.webp",
+      "media/cover-1200x800.png",
       "media/screenshot-1-home.png",
       "media/screenshot-2-edit.png",
       "media/screenshot-3-about.png"
     ],
     "icon": "media/icon-512.webp",
-    "cover": "media/cover-3x2-stacked.webp",
+    "cover": "media/cover-1200x800.png",
     "author": [
       {
         "name": "bandbbs_230727",
@@ -33,9 +33,15 @@
       }
     },
     "xmb10p": {
-      "version": "1.0.4",
-      "file_name": "downloads/madan_alert-1.0.4.canopus",
-      "versionCode": 104,
+      "version": "1.0.5",
+      "file_name": "downloads/madan_alert-1.0.5.canopus",
+      "versionCode": 105,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "修复os4下无法正常工作的问题"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
