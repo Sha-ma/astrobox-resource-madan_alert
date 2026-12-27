@@ -39,9 +39,9 @@
       }
     },
     "xmb10p": {
-      "version": "1.0.8",
-      "file_name": "downloads/madan_alert-1.0.8.canopus",
-      "versionCode": 108,
+      "version": "1.1.0",
+      "file_name": "downloads/madan_alert-1.1.0.canopus",
+      "versionCode": 110,
       "updatelogs": [
         {
           "version": "1.0.8",
