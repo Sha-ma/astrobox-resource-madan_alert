@@ -6,6 +6,8 @@
     "description": "环间本地日程 Canopus模块 本地提醒专用\n已实现功能：焦点通知 提前提醒",
     "preview": [
       "media/cover-1200x800.png",
+      "media/screen_main.png",
+      "media/screen_min.png",
       "media/screenshot-1-home.png",
       "media/screenshot-2-edit.png",
       "media/screenshot-3-about.png"
@@ -61,6 +63,22 @@
         "targets": [
           "xiaomi-band-10-pro-3.101.043"
         ]
+      }
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "downloads/madan_alert-1.1.0-band11-portable.canopus",
+      "versionCode": 110,
+      "canopus": {
+        "abi": 2
+      }
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/madan_alert-1.1.0-band10-portable.canopus",
+      "versionCode": 110,
+      "canopus": {
+        "abi": 2
       }
     }
   },
