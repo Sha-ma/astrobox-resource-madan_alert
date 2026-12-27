@@ -3,7 +3,7 @@
     "id": "madan_alert",
     "restype": "canopus",
     "name": "环间本地日程-通知模块",
-    "description": "环间本地日程 canopus模块 本地提醒专用",
+    "description": "环间本地日程 Canopus模块 本地提醒专用\n已实现功能：焦点通知 提前提醒",
     "preview": [
       "media/cover-1200x800.png",
       "media/screenshot-1-home.png",
@@ -22,21 +22,31 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.4",
-      "file_name": "downloads/madan_alert-1.0.4.canopus",
-      "versionCode": 104,
+      "version": "1.0.9",
+      "file_name": "downloads/9pro  madan_alert-1.0.9.canopus",
+      "versionCode": 109,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "全新支持焦点通知\n修复在手9P设备下无法安装的问题\n增加提前提醒"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
-          "xiaomi-band-10-pro-3.101.043"
+          "xiaomi-band-9-pro-3.1.190"
         ]
       }
     },
     "xmb10p": {
-      "version": "1.0.5",
-      "file_name": "downloads/madan_alert-1.0.5.canopus",
-      "versionCode": 105,
+      "version": "1.0.8",
+      "file_name": "downloads/madan_alert-1.0.8.canopus",
+      "versionCode": 108,
       "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "全新支持焦点通知\n增加提前提醒"
+        },
         {
           "version": "1.0.5",
           "content": "修复os4下无法正常工作的问题"
