@@ -30,10 +30,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.2.1",
-      "file_name": "downloads/madan_alert-1.2.1.canopus",
-      "versionCode": 121,
+      "version": "1.2.2",
+      "file_name": "downloads/madan_alert-1.2.2.canopus",
+      "versionCode": 122,
       "updatelogs": [
+        {
+          "version": "1.2.2",
+          "content": "修复焦点通知无法调用\n读取不到本地日程\n补全Canopus未适配震动接口的问题（通过另一种方式进行调用震动）"
+        },
         {
           "version": "1.2.1",
           "content": "修复通知无法正常显示问题"
