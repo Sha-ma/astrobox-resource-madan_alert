@@ -5,15 +5,11 @@
     "name": "环间本地日程-通知模块",
     "description": "环间本地日程 Canopus模块 本地提醒专用\n已实现功能：焦点通知 提前提醒",
     "preview": [
-      "media/cover-1200x800.png",
-      "media/screen_main.png",
-      "media/screen_min.png",
-      "media/screenshot-1-home.png",
-      "media/screenshot-2-edit.png",
-      "media/screenshot-3-about.png"
+      "media/11_提醒接口_主页.png",
+      "media/12_提醒接口_提醒提前.png"
     ],
     "icon": "media/icon-512.webp",
-    "cover": "media/cover-1200x800.png",
+    "cover": "media/cover-1200x800.webp",
     "author": [
       {
         "name": "bandbbs_230727",
@@ -30,10 +26,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.2.2",
-      "file_name": "downloads/madan_alert-1.2.2.canopus",
-      "versionCode": 122,
+      "version": "2.0.0",
+      "file_name": "downloads/madan_alert-2.0.0.canopus",
+      "versionCode": 200,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "重构ui 与功能调整"
+        },
         {
           "version": "1.2.2",
           "content": "修复焦点通知无法调用\n读取不到本地日程\n补全Canopus未适配震动接口的问题（通过另一种方式进行调用震动）"
@@ -59,10 +59,14 @@
       }
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/madan_alert-1.1.0.canopus",
-      "versionCode": 110,
+      "version": "2.0.0",
+      "file_name": "downloads/madan_alert-2.0.0-xmb10p.canopus",
+      "versionCode": 200,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "重构ui 与功能调整"
+        },
         {
           "version": "1.0.8",
           "content": "全新支持焦点通知\n增加提前提醒"
@@ -80,10 +84,14 @@
       }
     },
     "xmb11": {
-      "version": "1.2.0",
-      "file_name": "downloads/madan_alert-1.2.0-band11-portable.canopus",
-      "versionCode": 120,
+      "version": "2.0.0",
+      "file_name": "downloads/madan_alert-2.0.0-band11-portable.canopus",
+      "versionCode": 201,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "重构ui 与功能调整 解决无法调用焦点通知与普通通知的问题"
+        },
         {
           "version": "1.2.0",
           "content": "去掉多于显示文字"
@@ -94,10 +102,14 @@
       }
     },
     "xmb10": {
-      "version": "1.2.0",
-      "file_name": "downloads/madan_alert-1.2.0-band10-portable.canopus",
-      "versionCode": 120,
+      "version": "2.0.0",
+      "file_name": "downloads/madan_alert-2.0.0-band10-portable.canopus",
+      "versionCode": 200,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "重构ui 与功能调整"
+        },
         {
           "version": "1.2.0",
           "content": "去掉多于显示文字"
@@ -108,10 +120,14 @@
       }
     },
     "xmb10nfc": {
-      "version": "1.2.0",
-      "file_name": "downloads/madan_alert-1.2.0-band10-portable.canopus",
-      "versionCode": 120,
+      "version": "2.0.0",
+      "file_name": "downloads/madan_alert-2.0.0-band10-portable.canopus",
+      "versionCode": 200,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "重构ui 与功能调整"
+        },
         {
           "version": "1.2.0",
           "content": "去掉多于显示文字"
@@ -122,10 +138,14 @@
       }
     },
     "xmb11nfc": {
-      "version": "1.2.0",
-      "file_name": "downloads/madan_alert-1.2.0-band11-portable.canopus",
-      "versionCode": 120,
+      "version": "2.0.0",
+      "file_name": "downloads/madan_alert-2.0.0-band11-portable.canopus",
+      "versionCode": 201,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "重构ui 与功能调整"
+        },
         {
           "version": "1.2.0",
           "content": "去掉多于显示文字"
@@ -139,7 +159,7 @@
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
-      "recommended": [
+      "required": [
         {
           "type": "resource",
           "id": "canopus_manager"
